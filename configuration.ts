@@ -46,4 +46,8 @@ export const redirects = [
         from: "gitlab",
         to: "https://gitlab.com/linuskang",
     },
+    {
+        from: "business-2026",
+        to: "https://forms.cloud.microsoft/r/zuJbS60FFz",
+    }
 ]
